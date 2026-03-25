@@ -1,0 +1,71 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  align-items: left;
+  text-align: left;
+  flex-direction: column;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+label {
+  font-size: 16px;
+}
+
+input {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+#showarrival {
+  background-color: mediumblue;
+  color: white;
+  padding: 6px;
+  width: 200px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+#showarrival:hover {
+  background-color: slateblue;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+th {
+  background-color: #424242;
+  color: white;
+  text-align: left;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Highlight the arrival time */
+td:last-child {
+  font-weight: bold;
+  color: #2e7d32; /* Green for "Go" */
+}
+
+/* Loading and Error states */
+#arrivalschedule {
+  margin-top: 20px;
+  text-align: center;
+  font-style: italic;
+  color: #666;
+}
